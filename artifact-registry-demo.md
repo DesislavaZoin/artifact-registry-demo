@@ -30,14 +30,14 @@ gcloud artifacts repositories create demo-repo \
 --location=europe-north1
 ```
 
-## 3. Authenticate Docker
+## 4. Authenticate Docker
 Configure Docker to push and pull images from Artifact Registry using Google Cloud credentials
 
 ```bash
 gcloud auth configure-docker europe-north1-docker.pkg.dev
 ```
 
-## 4. Pull Test Image
+## 5. Pull Test Image
 
 Pull a sample Docker image 
 
@@ -45,7 +45,7 @@ Pull a sample Docker image
 docker pull busybox:latest
 ```
 
-## 5. Tag Image
+## 6. Tag Image
 Tag the image to match your Artifact Registry repository
 
 ```bash
@@ -59,19 +59,19 @@ Image path structure:
 `demo-repo` - repository name  
 `busybox:test` - image name
 
-## 6. Verify Local Images
+## 7. Verify Local Images
 ```bash
 docker images
 ```
 
-## 7. Push Image
+## 8. Push Image
 Push the image to Artifact Registry
 
 ```bash
 docker push europe-north1-docker.pkg.dev/$PROJECT_ID/demo-repo/busybox:test
 ```
 
-## 8. List Images in Repository
+## 9. List Images in Repository
 Verify that the image is stored in Artifact Registry
 
 ```bash
